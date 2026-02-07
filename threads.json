@@ -1,0 +1,279 @@
+{
+  "threads": [
+    {
+      "id": "thread_1770477166473",
+      "channel": "email",
+      "to": "bob@example.com",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hi Bob, when can you meet with me next week?",
+          "timestamp": "2026-02-07T15:12:46.474Z"
+        },
+        {
+          "role": "agent",
+          "content": "Subject: Meeting Availability Next Week\n\nHi,\n\nI'd be happy to help coordinate a meeting for next week. \n\nTo provide you with Bob's availability, I would need to check if I have any previous conversations with Bob about his schedule. Currently, I don't have any stored availability information from Bob or other conversations about his calendar for next week.\n\nTo move forward with scheduling, I can:\n1. Reach out to Bob directly to inquire about his availability for next week\n2. Wait for Bob to respond with his available time slots\n3. If you have specific days/times in mind, I can propose those to Bob\n\nWould you like me to contact Bob to gather his availability, or do you have specific time preferences you'd like me to propose for the meeting?\n\nPlease let me know how you'd like to proceed, and I'll coordinate accordingly.\n\nBest regards,\nYour Scheduling Assistant",
+          "timestamp": "2026-02-07T15:12:52.937Z"
+        }
+      ],
+      "createdAt": "2026-02-07T15:21:33.146Z",
+      "metadata": {}
+    },
+    {
+      "id": "thread_1770477317516",
+      "channel": "email",
+      "to": "bob@example.com",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Hi Bob, when can you meet with me next week?",
+          "timestamp": "2026-02-07T15:15:17.516Z"
+        },
+        {
+          "role": "agent",
+          "content": "Subject: Re: Meeting Availability Next Week\n\nHi there,\n\nI'd be happy to help coordinate a meeting for next week. To provide you with Bob's availability, I'll need to check on a few things:\n\n1. **Bob's current schedule** - I don't currently have access to Bob's calendar or any previous availability information from other conversations about meetings with Bob next week.\n\n2. **Your availability** - It would be helpful to know which days and times work best for you as well.\n\n3. **Meeting details** - Could you share:\n   - Preferred meeting duration\n   - Whether this will be in-person or virtual\n   - Any specific days/times you prefer or need to avoid\n\nOnce I have this information, I can better assist in finding a mutually convenient time. If you've already discussed potential times with Bob through another channel (SMS or a previous email), please let me know those details so I can help identify the best option.\n\nWould you like to share your availability first, and I can then coordinate with Bob's schedule?\n\nBest regards,\nYour Scheduling Assistant",
+          "timestamp": "2026-02-07T15:15:25.847Z"
+        },
+        {
+          "role": "user",
+          "content": "I'm available Monday from 2 to 4 PM and Wednesday is completely free",
+          "sender": "bob@example.com",
+          "timestamp": "2026-02-07T15:15:52.589Z"
+        },
+        {
+          "role": "agent",
+          "content": "Subject: Re: Meeting Availability Next Week\n\nHi there,\n\nThank you for providing your availability! I now have the following information:\n\n**Your availability:**\n- Monday: 2:00 PM - 4:00 PM\n- Wednesday: Completely free\n\n**Bob's availability** (from bob@example.com):\n- Monday: 2:00 PM - 4:00 PM  \n- Wednesday: Completely free\n\nGreat news! Your schedules align perfectly. You both share the following available time slots for next week:\n\n✅ **Monday between 2:00 PM - 4:00 PM**\n✅ **Wednesday - any time** (since you're both completely free)\n\nTo finalize the meeting, I'd recommend:\n1. **Choose your preferred option:** Would you prefer Monday afternoon or would Wednesday work better?\n2. **Specify the duration:** How long do you anticipate the meeting will last?\n3. **Meeting format:** Will this be in-person or virtual?\n\nIf Wednesday works for both of you, you'll have maximum flexibility to choose a time that suits your energy levels and other soft commitments for that day.\n\nPlease let me know your preferences, and I can send a calendar invitation to both you and Bob to confirm the meeting.\n\nBest regards,\nYour Scheduling Assistant",
+          "timestamp": "2026-02-07T15:16:02.228Z"
+        }
+      ],
+      "createdAt": "2026-02-07T15:21:33.146Z",
+      "metadata": {}
+    },
+    {
+      "id": "thread_1770477374822",
+      "channel": "sms",
+      "to": "sarah@example.com",
+      "messages": [
+        {
+          "role": "user",
+          "content": "What days can Sarah meet next week?",
+          "timestamp": "2026-02-07T15:16:14.822Z"
+        },
+        {
+          "role": "agent",
+          "content": "I don't have any information about Sarah's availability for next week. Would you like me to help coordinate? Do you have her contact info or preferred times?",
+          "timestamp": "2026-02-07T15:16:17.954Z"
+        },
+        {
+          "role": "user",
+          "content": "Tuesday afternoon or Wednesday anytime works for me",
+          "sender": "sarah@example.com",
+          "timestamp": "2026-02-07T15:16:45.559Z"
+        },
+        {
+          "role": "agent",
+          "content": "Got it! Sarah is available Tuesday afternoon or Wednesday anytime. This matches your availability perfectly. Should I confirm one of these times with her?",
+          "timestamp": "2026-02-07T15:16:49.057Z"
+        }
+      ],
+      "createdAt": "2026-02-07T15:21:33.146Z",
+      "metadata": {}
+    },
+    {
+      "id": "thread_1770477475379",
+      "channel": "sms",
+      "to": "bob@example.com",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Can you meet Friday for a meeting?",
+          "timestamp": "2026-02-07T15:17:55.379Z"
+        },
+        {
+          "role": "agent",
+          "content": "I can check Friday availability. I haven't gathered any availability info from other conversations yet. What time Friday works for you, and who else needs to...",
+          "timestamp": "2026-02-07T15:17:58.524Z"
+        },
+        {
+          "role": "user",
+          "content": "Friday afternoon after 2pm is perfect for me",
+          "sender": "bob@example.com",
+          "timestamp": "2026-02-07T15:18:21.193Z"
+        },
+        {
+          "role": "agent",
+          "content": "Got it! Bob can do Friday after 2pm. Do you have a specific time in mind? And should I coordinate with anyone else for this meeting?",
+          "timestamp": "2026-02-07T15:18:24.141Z"
+        }
+      ],
+      "createdAt": "2026-02-07T15:21:33.146Z",
+      "metadata": {}
+    },
+    {
+      "id": "thread_1770477513298",
+      "channel": "email",
+      "to": "carol@example.com",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Can you meet Friday?",
+          "timestamp": "2026-02-07T15:18:33.298Z"
+        },
+        {
+          "role": "agent",
+          "content": "Subject: Re: Meeting Request for Friday\n\nDear Colleague,\n\nThank you for reaching out about meeting on Friday.\n\nI'd be happy to help coordinate this meeting. However, I should note that I don't currently have any availability information from other participants or previous conversations to reference. \n\nTo ensure we find a time that works for everyone:\n\n1. Could you please confirm which specific Friday you're referring to and your preferred time slots?\n\n2. Who else needs to be included in this meeting? Once I know the participants, I can check if I have any existing availability information from them through other channels.\n\n3. What is your availability on Friday? Are there any time constraints I should be aware of?\n\n4. Is this date flexible in case we encounter scheduling conflicts with other attendees?\n\nOnce I have this information, I'll be better equipped to identify any potential conflicts and suggest optimal meeting times that work for all parties involved.\n\nPlease let me know these details, and I'll assist in coordinating a time that accommodates everyone's schedule.\n\nBest regards,\nYour Scheduling Assistant",
+          "timestamp": "2026-02-07T15:18:42.411Z"
+        },
+        {
+          "role": "user",
+          "content": "I'm completely free all day Friday",
+          "sender": "carol@example.com",
+          "timestamp": "2026-02-07T15:19:08.747Z"
+        },
+        {
+          "role": "agent",
+          "content": "Subject: Re: Meeting Request for Friday - Availability Update\n\nDear Colleague,\n\nThank you for the update! I've now received availability information from Carol.\n\n**Current Availability Status:**\n- **Carol** (via email): Completely free all day Friday ✓\n- **You**: Awaiting your specific availability for Friday\n\nThis is excellent news that Carol has full flexibility on Friday. Since Carol can accommodate any time that day, we can focus on finding a time that works best with your schedule.\n\nTo move forward with scheduling:\n\n1. **Your availability**: Could you please share your available time slots on Friday? With Carol being free all day, we can select whatever time works best for you.\n\n2. **Other participants**: Are there any other attendees who need to join this meeting? I haven't received availability information from anyone else yet, so please let me know if I should be coordinating with additional people.\n\n3. **Meeting details**: What duration should I block for this meeting, and would you prefer morning or afternoon?\n\nSince we have at least one confirmed participant (Carol) with full availability, we're in a good position to lock in a time once I have your schedule. If other participants need to be included, I'll check for any potential conflicts once you provide their names.\n\nPlease share your Friday availability, and I'll confirm the meeting time with all parties.\n\nBest regards,\nYour Scheduling Assistant",
+          "timestamp": "2026-02-07T15:19:20.954Z"
+        }
+      ],
+      "createdAt": "2026-02-07T15:21:33.146Z",
+      "metadata": {}
+    },
+    {
+      "id": "thread_1770477582566",
+      "channel": "email",
+      "to": "you@example.com",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Schedule Bob and Carol for Friday",
+          "timestamp": "2026-02-07T15:19:42.566Z"
+        },
+        {
+          "role": "agent",
+          "content": "Subject: Scheduling Bob and Carol for Friday - Availability Confirmed\n\nDear User,\n\nI've reviewed the availability information I've gathered from previous conversations across email and SMS channels, and I have good news regarding scheduling Bob and Carol for Friday.\n\n**Current Availability Status for Friday:**\n- **Bob** (via SMS): Available Friday afternoon after 2pm\n- **Carol** (via email): Completely free all day Friday\n\n✅ **No conflicts detected** - Both Bob and Carol have compatible availability on Friday. They can meet any time Friday afternoon after 2pm, as this works within both of their schedules.\n\n**Recommended Action:**\nI suggest scheduling the meeting for Friday afternoon, any time after 2:00 PM. Would you like me to propose a specific time, such as 2:30 PM or 3:00 PM?\n\nPlease note that I also have availability information for Bob showing he's available Monday 2-4 PM and all day Wednesday (via email), though this differs from his Friday availability communicated via SMS. The Friday afternoon slot appears to be his most recent preference for this particular meeting.\n\nPlease let me know if you'd like me to proceed with confirming a specific time on Friday afternoon, or if you need any additional coordination.\n\nBest regards,\nYour Scheduling Assistant",
+          "timestamp": "2026-02-07T15:19:52.465Z"
+        }
+      ],
+      "createdAt": "2026-02-07T15:21:33.146Z",
+      "metadata": {}
+    },
+    {
+      "id": "thread_1770477610068",
+      "channel": "email",
+      "to": "alex@example.com",
+      "messages": [
+        {
+          "role": "user",
+          "content": "When can you interview with us next week?",
+          "timestamp": "2026-02-07T15:20:10.068Z"
+        },
+        {
+          "role": "agent",
+          "content": "Subject: Re: Interview Availability Next Week\n\nDear Hiring Team,\n\nThank you for reaching out about scheduling an interview for next week. I'd be happy to coordinate a time that works for everyone.\n\nBefore I provide my availability, I want to note that **I have not yet gathered availability information from other participants in this interview process through any previous email or SMS conversations**. \n\nTo help facilitate the best scheduling outcome, could you please share:\n- Who will be participating in the interview?\n- Any preferred days or time slots from the interview panel?\n- The expected duration of the interview\n- Whether this will be in-person or virtual?\n\nOnce I have this information, I can cross-reference it with my schedule and identify optimal times that work for all parties. If I receive any additional availability information from other channels, I will make sure to highlight any potential conflicts or overlapping availability to ensure we find a mutually convenient time.\n\nI'm generally flexible next week and can work around the team's availability. Please let me know your preferences, and I'll coordinate accordingly.\n\nBest regards,\n[Your Scheduling Assistant]",
+          "timestamp": "2026-02-07T15:20:19.969Z"
+        },
+        {
+          "role": "user",
+          "content": "I can only do Friday next week because I'm giving two weeks notice at my current job",
+          "sender": "alex@example.com",
+          "timestamp": "2026-02-07T15:20:38.148Z"
+        },
+        {
+          "role": "agent",
+          "content": "Subject: Re: Interview Availability - Friday Constraint Noted\n\nDear Hiring Team,\n\nThank you for providing your availability, Alex. I've noted that **you can only do Friday next week** due to giving your two weeks notice at your current job.\n\n**Current Availability Status:**\n- Alex (alex@example.com): **ONLY available Friday next week**\n- Other interview participants: Not yet confirmed\n\nI want to ensure transparency in the scheduling process: **I have not yet received availability information from other interview participants through any email or SMS conversations**. This means I cannot yet identify if Friday works for everyone else involved in the interview process.\n\nTo move forward efficiently, I need to:\n1. Confirm who else will be participating in the interview\n2. Check if Friday is feasible for all other participants\n3. If Friday doesn't work for others, explore alternative solutions\n\n**Potential scheduling considerations:**\n- If other interviewers cannot accommodate Friday, would a virtual interview be possible to provide more flexibility?\n- Could the interview potentially be scheduled for the following week instead?\n- Would it be possible to conduct the interview in multiple parts if Friday is particularly challenging for the full panel?\n\nI'll prioritize gathering availability from other participants with Friday as the target date. Once I receive their responses, I'll immediately flag any conflicts and work on finding a solution that accommodates your Friday-only availability.\n\nBest regards,\n[Your Scheduling Assistant]",
+          "timestamp": "2026-02-07T15:20:50.834Z"
+        }
+      ],
+      "createdAt": "2026-02-07T15:21:33.146Z",
+      "metadata": {}
+    },
+    {
+      "id": "thread_1770477659618",
+      "channel": "sms",
+      "to": "jordan@example.com",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Can you interview Alex next week?",
+          "timestamp": "2026-02-07T15:20:59.618Z"
+        },
+        {
+          "role": "agent",
+          "content": "I can help coordinate that interview with Alex. I haven't gathered any availability information from other conversations yet. What days/times work best for y...",
+          "timestamp": "2026-02-07T15:21:02.701Z"
+        },
+        {
+          "role": "user",
+          "content": "I'm at a conference Friday but any other day works",
+          "sender": "jordan@example.com",
+          "timestamp": "2026-02-07T15:21:17.985Z"
+        },
+        {
+          "role": "agent",
+          "content": "Thanks Jordan! You're available Mon-Thu next week. I haven't heard from Alex yet about their availability. Should I reach out to them for times?",
+          "timestamp": "2026-02-07T15:21:20.741Z"
+        }
+      ],
+      "createdAt": "2026-02-07T15:21:33.146Z",
+      "metadata": {}
+    },
+    {
+      "id": "thread_1770477693146",
+      "channel": "email",
+      "to": "recruiter@example.com",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Schedule interview between Alex and Jordan",
+          "timestamp": "2026-02-07T15:21:33.146Z"
+        },
+        {
+          "role": "agent",
+          "content": "Subject: Interview Scheduling - Alex & Jordan - Availability Conflict Identified\n\nDear User,\n\nI've reviewed the availability information I've gathered from previous conversations to coordinate the interview between Alex and Jordan, and I've identified a **scheduling conflict** that needs to be addressed:\n\n**CONFLICT DETECTED:**\n- **Alex** (via email): Can ONLY do Friday next week (giving two weeks notice at current job)\n- **Jordan** (via SMS): Is at a conference Friday and available any OTHER day except Friday\n\nThis creates a direct conflict as Alex's only available day is the one day Jordan cannot meet.\n\n**Current Situation:**\n- ✗ Friday: Alex's ONLY available day / Jordan UNAVAILABLE (at conference)\n- ✗ Monday-Thursday: Jordan available / Alex UNAVAILABLE\n\n**Recommended Actions:**\n1. **Check with Alex** if there's any flexibility in their schedule given their two-week notice situation - perhaps they could arrange a brief break on another day?\n2. **Confirm with Jordan** if they might have any breaks during their Friday conference for a virtual interview\n3. Consider scheduling for the following week if Alex's availability changes after giving notice\n\nHow would you like me to proceed with resolving this conflict? Should I reach out to both parties to explore flexible options, or would you prefer to suggest an alternative arrangement?\n\nBest regards,\nScheduling Assistant",
+          "timestamp": "2026-02-07T15:21:43.811Z"
+        }
+      ],
+      "createdAt": "2026-02-07T15:21:33.146Z",
+      "metadata": {}
+    }
+  ],
+  "availabilities": [
+    {
+      "person": "bob",
+      "availability": "I'm available Monday from 2 to 4 PM and Wednesday is completely free",
+      "channel": "email",
+      "threadId": "thread_1770477317516"
+    },
+    {
+      "person": "sarah",
+      "availability": "Tuesday afternoon or Wednesday anytime works for me",
+      "channel": "sms",
+      "threadId": "thread_1770477374822"
+    },
+    {
+      "person": "bob",
+      "availability": "Friday afternoon after 2pm is perfect for me",
+      "channel": "sms",
+      "threadId": "thread_1770477475379"
+    },
+    {
+      "person": "carol",
+      "availability": "I'm completely free all day Friday",
+      "channel": "email",
+      "threadId": "thread_1770477513298"
+    },
+    {
+      "person": "alex",
+      "availability": "I can only do Friday next week because I'm giving two weeks notice at my current job",
+      "channel": "email",
+      "threadId": "thread_1770477610068"
+    },
+    {
+      "person": "jordan",
+      "availability": "I'm at a conference Friday but any other day works",
+      "channel": "sms",
+      "threadId": "thread_1770477659618"
+    }
+  ]
+}
